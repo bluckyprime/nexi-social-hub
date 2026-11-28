@@ -11,7 +11,7 @@ body {
   min-height: 100vh;
   background: #090817;
   color: #fff;
-  font-family: Arial, sans-serif;
+  font-family: "Poppins", "Segoe UI", sans-serif;
   overflow-x: hidden;
 }
 
@@ -261,5 +261,68 @@ footer {
 @media (max-width: 699px) {
   :root {
     --bg-image: url("assets/nexi-background-mobile.jpg");
+  }
+}
+
+
+/* NEXI premium typography and social cards */
+h1, h2, .brand, .social-link, .universe-label {
+  font-family: "Outfit", "Poppins", sans-serif;
+}
+
+h2 {
+  font-weight: 600;
+  letter-spacing: .3px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 68px;
+  padding: 16px 18px;
+  position: relative;
+  border: 1px solid #ffffff26;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff13, #ffffff07);
+  box-shadow: 0 8px 28px #00000025;
+  backdrop-filter: blur(14px);
+  color: white;
+  text-decoration: none;
+  font-family: "Outfit", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .3px;
+  transition: .25s ease;
+}
+
+.social-link:hover {
+  border-color: #bb91ff;
+  background: #9b68ff30;
+  box-shadow: 0 12px 34px #9b68ff35;
+  transform: translateY(-3px);
+}
+
+.social-icon {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+  flex: 0 0 23px;
+}
+
+.social-name {
+  font-size: 14px;
+}
+
+.social-arrow {
+  color: #c8a7ff;
+  font-size: 17px;
+  margin-left: auto;
+}
+
+@media (max-width: 380px) {
+  .social-link {
+    min-height: 62px;
   }
 }

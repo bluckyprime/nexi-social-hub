@@ -1,14 +1,14 @@
 
 // Social profile URLs will be added after design approval.
 const socials = [
-  ["YouTube", ""],
-  ["TikTok", ""],
-  ["Instagram", ""],
-  ["Facebook", ""],
-  ["X", ""],
-  ["Threads", ""],
-  ["Pinterest", ""],
-  ["Snapchat", ""]
+  ["YouTube", "https://www.youtube.com/@nexiprimeb"],
+  ["TikTok", "https://www.tiktok.com/@nexiprimeb"],
+  ["Instagram", "https://www.instagram.com/nexiprimeb/"],
+  ["Facebook", "https://www.facebook.com/share/1DB3LFLmFb/"],
+  ["X", "https://x.com/nexiprimeb"],
+  ["Threads", "https://www.threads.com/@nexiprimeb"],
+  ["Pinterest", "https://pin.it/5QtaNgaFR"],
+  ["Snapchat", "https://www.snapchat.com/add/nexiprimeb"]
 ];
 
 const container = document.getElementById("social-links");

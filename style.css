@@ -1,7 +1,7 @@
 
 :root {
   --purple: #b78aff;
-  --bg-image: radial-gradient(circle at 50% 20%, #38205f, #090817 65%);
+  --bg-image: url("assets/nexi-background-desktop.jpg");
 }
 
 * { box-sizing: border-box; }
@@ -254,4 +254,12 @@ footer {
 @media (max-width: 380px) {
   .social-grid { grid-template-columns: 1fr; }
   footer { flex-direction: column; text-align: center; }
+}
+
+
+
+@media (max-width: 699px) {
+  :root {
+    --bg-image: url("assets/nexi-background-mobile.jpg");
+  }
 }
